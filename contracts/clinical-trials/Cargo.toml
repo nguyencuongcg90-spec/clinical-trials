@@ -1,0 +1,17 @@
+[package]
+name = "clinical-trials"
+version = "1.0.0"
+edition = "2021"
+authors = ["Hieu Van Le"]
+description = "Clinical Trials Smart Contract for Stellar Blockchain"
+publish = false
+
+[lib]
+crate-type = ["lib", "cdylib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
